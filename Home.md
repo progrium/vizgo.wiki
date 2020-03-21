@@ -1,3 +1,15 @@
+# Connection Types
+
+## Flow Connection
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/conn-flow.png" width="300">| `defer s.mu.Lock()` <br> `foobar()` <br> `return ...`|
+
+## Expression Connection
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/conn-expr.png" width="300">| `foobar(req, s && s.listener)`|
+
 # Block Types
 
 ## Expressions
