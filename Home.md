@@ -20,15 +20,42 @@
 |-|-|
 |<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/conditional.png" width="300">| `if foo == "foo" && true {` <br /> `  handler.ServeHTTP()` <br /> `}` <br /> `foobar()`|
 
-## TODO
+## For loops
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/for.png" width="300">| `for true {` <br /> `  foobar()` <br /> `}` |
 
-* conditional
-* loops: for, range
-* operators (arithmetic, logic, etc)
-* defer
-* send
-* return
-* continue
+## For ranges
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/for-range.png" width="300">| `for idx, val := range items {` <br /> `  foobar(val, ...)` <br /> `}` |
+
+## Operators
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/operators.png" width="300">| `!(myVar == "foo" && true)` |
+
+## Defers
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/defer.png" width="300">| `defer s.mu.Lock()` |
+
+## Sends
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/send.png" width="300">| `ch <- "foo"` |
+
+## Returns
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/return.png" width="300">| `return "foobar", nil` |
+
+## Continues and Breaks
+|Visual|Code|
+|-|-|
+|<img src="https://raw.githubusercontent.com/progrium/constructor/master/docs/images/continue.png" width="300">| `continue` <br /> `break`|
+
+## TODO
 * switch
 * select
 * goto, labels
